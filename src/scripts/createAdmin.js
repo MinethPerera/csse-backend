@@ -3,8 +3,8 @@ const bcrypt = require('bcryptjs');
 require('dotenv').config();
 
 // Import models
-const User = require('../models/users.model.ts');
-const Doctor = require('../models/doctor.model.ts');
+const User = require('../models/users.model');
+const Admin = require('../models/admin.model');
 
 const createAdmin = async () => {
   try {
